@@ -1,0 +1,34 @@
+# Local environments and generated build/test files
+node_modules/
+venv*/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+build/
+
+# Data, trained weights, and experiment outputs
+data/
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.ckpt
+models/*.weights
+models/runs/
+training/runs/
+training/phase26_acceptance_test_results.json
+
+# Local backups, scratch work, and generated visualizations
+backup/
+backups/
+scratch/
+screenshots/
+tmp_*/
+/*.png
+scripts/*.png
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example

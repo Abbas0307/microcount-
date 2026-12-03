@@ -1,0 +1,547 @@
+{
+  "specimen": "REAL_PS_SDS_0.01mM_PS_3.1_10_7_21.png",
+  "resolution": "400x400",
+  "gt_total": 38,
+  "gt_breakdown": {
+    "Fragment": 34,
+    "Fibre": 1,
+    "Pellet": 1,
+    "Film": 2
+  },
+  "raw_proposals_count": 62,
+  "accepted_count": 24,
+  "accepted_breakdown": {
+    "Fragment": 20,
+    "Film": 4
+  },
+  "rejected_count": 38,
+  "rejection_reasons": {
+    "BELOW_CONFIDENCE_THRESHOLD": 38
+  },
+  "accepted_detections": [
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        126.9,
+        342.5,
+        145.5,
+        359.4
+      ],
+      "conf": 0.783,
+      "w": 18.7,
+      "h": 16.9
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        126.1,
+        164.0,
+        145.9,
+        181.0
+      ],
+      "conf": 0.667,
+      "w": 19.8,
+      "h": 17.0
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        348.4,
+        222.0,
+        374.3,
+        249.5
+      ],
+      "conf": 0.352,
+      "w": 26.0,
+      "h": 27.5
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        111.7,
+        190.3,
+        169.8,
+        245.3
+      ],
+      "conf": 0.291,
+      "w": 58.2,
+      "h": 55.0
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        64.0,
+        246.4,
+        92.0,
+        274.2
+      ],
+      "conf": 0.232,
+      "w": 28.0,
+      "h": 27.9
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        312.5,
+        143.3,
+        371.3,
+        202.2
+      ],
+      "conf": 0.228,
+      "w": 58.8,
+      "h": 58.9
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        112.2,
+        119.6,
+        168.4,
+        167.4
+      ],
+      "conf": 0.217,
+      "w": 56.2,
+      "h": 47.8
+    },
+    {
+      "class_id": 2,
+      "class_name": "Film",
+      "bbox": [
+        186.2,
+        188.5,
+        306.0,
+        318.8
+      ],
+      "conf": 0.133,
+      "w": 119.8,
+      "h": 130.3
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        291.1,
+        89.9,
+        363.8,
+        150.9
+      ],
+      "conf": 0.129,
+      "w": 72.7,
+      "h": 60.9
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        270.2,
+        130.8,
+        287.5,
+        150.4
+      ],
+      "conf": 0.121,
+      "w": 17.3,
+      "h": 19.6
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        5.3,
+        90.7,
+        37.9,
+        120.2
+      ],
+      "conf": 0.103,
+      "w": 32.7,
+      "h": 29.5
+    },
+    {
+      "class_id": 2,
+      "class_name": "Film",
+      "bbox": [
+        47.6,
+        0.0,
+        178.6,
+        102.8
+      ],
+      "conf": 0.101,
+      "w": 131.0,
+      "h": 102.8
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        237.6,
+        309.0,
+        256.2,
+        326.9
+      ],
+      "conf": 0.09,
+      "w": 18.6,
+      "h": 18.0
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        155.1,
+        259.6,
+        210.5,
+        325.2
+      ],
+      "conf": 0.087,
+      "w": 55.5,
+      "h": 65.7
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        67.5,
+        92.1,
+        80.6,
+        104.5
+      ],
+      "conf": 0.076,
+      "w": 13.1,
+      "h": 12.4
+    },
+    {
+      "class_id": 2,
+      "class_name": "Film",
+      "bbox": [
+        130.4,
+        30.6,
+        263.0,
+        153.8
+      ],
+      "conf": 0.068,
+      "w": 132.7,
+      "h": 123.2
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        103.6,
+        368.6,
+        118.5,
+        383.5
+      ],
+      "conf": 0.068,
+      "w": 14.9,
+      "h": 14.9
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        4.5,
+        130.5,
+        81.3,
+        196.9
+      ],
+      "conf": 0.065,
+      "w": 76.7,
+      "h": 66.4
+    },
+    {
+      "class_id": 2,
+      "class_name": "Film",
+      "bbox": [
+        253.5,
+        20.2,
+        369.3,
+        120.1
+      ],
+      "conf": 0.062,
+      "w": 115.8,
+      "h": 99.9
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        239.1,
+        173.9,
+        289.2,
+        222.2
+      ],
+      "conf": 0.061,
+      "w": 50.1,
+      "h": 48.3
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        366.0,
+        67.6,
+        385.6,
+        89.0
+      ],
+      "conf": 0.055,
+      "w": 19.6,
+      "h": 21.5
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        27.4,
+        211.2,
+        42.2,
+        226.7
+      ],
+      "conf": 0.054,
+      "w": 14.7,
+      "h": 15.6
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        63.2,
+        262.3,
+        145.4,
+        336.8
+      ],
+      "conf": 0.051,
+      "w": 82.2,
+      "h": 74.6
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        292.4,
+        22.2,
+        359.0,
+        78.5
+      ],
+      "conf": 0.05,
+      "w": 66.6,
+      "h": 56.3
+    }
+  ],
+  "rejected_detections": [
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        0.0,
+        31.4,
+        22.5,
+        55.1
+      ],
+      "conf": 0.048,
+      "w": 22.5,
+      "h": 23.7,
+      "reason": "BELOW_CONFIDENCE_THRESHOLD"
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        323.1,
+        367.1,
+        365.1,
+        400.0
+      ],
+      "conf": 0.045,
+      "w": 42.0,
+      "h": 32.9,
+      "reason": "BELOW_CONFIDENCE_THRESHOLD"
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        40.4,
+        244.4,
+        56.7,
+        259.6
+      ],
+      "conf": 0.037,
+      "w": 16.2,
+      "h": 15.2,
+      "reason": "BELOW_CONFIDENCE_THRESHOLD"
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        196.8,
+        0.0,
+        215.5,
+        13.5
+      ],
+      "conf": 0.036,
+      "w": 18.6,
+      "h": 13.5,
+      "reason": "BELOW_CONFIDENCE_THRESHOLD"
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        241.4,
+        182.0,
+        266.1,
+        207.1
+      ],
+      "conf": 0.033,
+      "w": 24.7,
+      "h": 25.1,
+      "reason": "BELOW_CONFIDENCE_THRESHOLD"
+    },
+    {
+      "class_id": 2,
+      "class_name": "Film",
+      "bbox": [
+        279.2,
+        254.2,
+        396.3,
+        357.6
+      ],
+      "conf": 0.024,
+      "w": 117.2,
+      "h": 103.5,
+      "reason": "BELOW_CONFIDENCE_THRESHOLD"
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        357.8,
+        178.7,
+        392.0,
+        213.4
+      ],
+      "conf": 0.023,
+      "w": 34.1,
+      "h": 34.7,
+      "reason": "BELOW_CONFIDENCE_THRESHOLD"
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        269.9,
+        354.9,
+        284.5,
+        367.0
+      ],
+      "conf": 0.023,
+      "w": 14.7,
+      "h": 12.1,
+      "reason": "BELOW_CONFIDENCE_THRESHOLD"
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        58.2,
+        219.8,
+        71.5,
+        231.0
+      ],
+      "conf": 0.022,
+      "w": 13.3,
+      "h": 11.2,
+      "reason": "BELOW_CONFIDENCE_THRESHOLD"
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        147.5,
+        144.0,
+        166.5,
+        162.2
+      ],
+      "conf": 0.018,
+      "w": 19.0,
+      "h": 18.3,
+      "reason": "BELOW_CONFIDENCE_THRESHOLD"
+    },
+    {
+      "class_id": 2,
+      "class_name": "Film",
+      "bbox": [
+        0.0,
+        120.1,
+        86.2,
+        209.4
+      ],
+      "conf": 0.017,
+      "w": 86.2,
+      "h": 89.3,
+      "reason": "BELOW_CONFIDENCE_THRESHOLD"
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        259.5,
+        52.7,
+        318.5,
+        110.8
+      ],
+      "conf": 0.017,
+      "w": 59.0,
+      "h": 58.1,
+      "reason": "BELOW_CONFIDENCE_THRESHOLD"
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        315.9,
+        348.0,
+        328.0,
+        359.0
+      ],
+      "conf": 0.013,
+      "w": 12.1,
+      "h": 11.0,
+      "reason": "BELOW_CONFIDENCE_THRESHOLD"
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fragment",
+      "bbox": [
+        235.0,
+        243.6,
+        305.5,
+        304.5
+      ],
+      "conf": 0.012,
+      "w": 70.5,
+      "h": 60.9,
+      "reason": "BELOW_CONFIDENCE_THRESHOLD"
+    },
+    {
+      "class_id": 2,
+      "class_name": "Film",
+      "bbox": [
+        59.9,
+        269.8,
+        147.0,
+        346.9
+      ],
+      "conf": 0.012,
+      "w": 87.2,
+      "h": 77.1,
+      "reason": "BELOW_CONFIDENCE_THRESHOLD"
+    }
+  ]
+}

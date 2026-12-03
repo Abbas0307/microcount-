@@ -1,0 +1,75 @@
+{
+  "application": "MicroCount AI Environmental CV Engine & Scientific Workstation",
+  "version": "1.1.0",
+  "release_tag": "v1.1.0-academic-final-freeze",
+  "release_date": "2026-11-07",
+  "course": "Biology for Engineers",
+  "status": "ACADEMIC_RELEASE_VERIFIED",
+  "frozen_evaluation_configuration_sha256": "da119d7f2e8fd69c1685a30fe39dce9de6a892b62a86c312de2617eceecbbf94",
+  "dataset": {
+    "name": "MicroCount AI Environmental Microscopy Benchmark",
+    "total_images": 119,
+    "total_annotations": 2542,
+    "splits": {
+      "train": {
+        "images": 84,
+        "annotations": 1819,
+        "classes": { "Fragment": 1546, "Pellet": 213, "Film": 52, "Fibre": 8 }
+      },
+      "val": {
+        "images": 21,
+        "annotations": 68,
+        "classes": { "Fragment": 54, "Pellet": 9, "Film": 5, "Fibre": 0 }
+      },
+      "test": {
+        "images": 14,
+        "annotations": 655,
+        "classes": { "Fragment": 343, "Pellet": 310, "Fibre": 1, "Film": 1 }
+      }
+    },
+    "split_leakage": "0 overlapping files (CLEAN)"
+  },
+  "models": {
+    "microcount_yolo_trained": {
+      "filename": "microcount_yolo_trained.pt",
+      "sha256": "b12d88020b812bb54a5a81244961e9771034ceadbfab6d38bf26a3bec03bfd7a",
+      "governance_role": "Production Baseline Active (Synthetic Demonstration Baseline)",
+      "operating_conf": 0.25,
+      "val_metrics": { "localization_f1": 0.0, "mAP50": 0.0154, "counting_mae": 3.24 },
+      "locked_test_metrics": { "localization_f1": 0.0, "mAP50": 0.0, "counting_mae": 46.79 }
+    },
+    "microcount_yolo_real_v3_robust": {
+      "filename": "microcount_yolo_real_v3_robust.pt",
+      "sha256": "099083f38e9e7b59e0b7bfd59037082856d07aae85aa4167c743d744e5c376d3",
+      "governance_role": "Laboratory Reference Standard (Conservative Laboratory Screening)",
+      "operating_conf": 0.05,
+      "val_metrics": { "localization_f1": 0.3853, "mAP50": 0.1598, "counting_mae": 1.38, "precision": 0.5122, "recall": 0.3088 },
+      "locked_test_metrics": { "localization_f1": 0.0610, "mAP50": 0.0469, "counting_mae": 44.43, "precision": 0.6364, "recall": 0.0321 }
+    },
+    "microcount_yolo11n_p2_gpu_trained": {
+      "filename": "microcount_yolo11n_p2_gpu_trained.pt",
+      "sha256": "4efd5cbcd269860a4b434d3dc265c42321274e1b5272c98052f2af05db79316c",
+      "governance_role": "Human-Assisted High-Sensitivity Research Model (P2 Architecture)",
+      "operating_conf": 0.05,
+      "val_metrics": { "localization_f1": 0.2675, "mAP50": 0.2299, "mAP50_95": 0.1224, "counting_mae": 9.19, "small_recall": 0.673 },
+      "locked_test_metrics": { "localization_f1": 0.0357, "mAP50": 0.0512, "mAP50_95": 0.0239, "counting_mae": 45.50, "precision": 0.6667 }
+    },
+    "microcount_yolo_hard_negative": {
+      "filename": "microcount_yolo_hard_negative.pt",
+      "sha256": "9fb1b3d93ac6d976d79022da5f057ef9a2e280f699a00ddc036323ec888cd255",
+      "governance_role": "High-Recall Reference Standard (Experimental / Unpromoted)",
+      "operating_conf": 0.01,
+      "val_metrics": { "localization_f1": 0.2508, "mAP50": 0.0861, "counting_mae": 8.71, "small_recall": 0.531 },
+      "locked_test_metrics": { "localization_f1": 0.2220, "mAP50": 0.0364, "counting_mae": 87.29, "recall": 0.3542, "tp": 232, "fp": 1203 }
+    }
+  },
+  "qa_verification": {
+    "total_regression_tests": 228,
+    "tests_passed": 228,
+    "tests_failed": 0,
+    "pass_rate_pct": 100.0,
+    "vite_production_build": "PASS (0 errors, 2077 modules)",
+    "backend_health": "PASS (HTTP 200, healthy)",
+    "browser_verification": "PASS (0 console errors, 0 ErrorBoundary triggers)"
+  }
+}

@@ -1,0 +1,514 @@
+<USER_REQUEST>
+# MICROCOUNT AI — FINAL PROJECT COMPLETION & RELEASE READINESS
+## FINAL PHASE — PRODUCT AUDIT, SCIENTIFIC INTEGRITY, UI, WORKFLOW & DEMONSTRATION
+
+You are completing MICROCOUNT AI, an AI-assisted microscopy image-analysis platform developed for Biology for Engineers.
+
+The model-development cycle is formally closed.
+
+Existing research findings:
+- Phase 20: 100-epoch YOLO11n-P2 local RTX 4050 training completed.
+- Phase 21: Three-model locked test comparison completed.
+- Candidate v3 remains the current laboratory reference.
+- YOLO11n-P2 remains an experimental research candidate.
+- Model B remains an experimental high-recall reference.
+- P2 production promotion was rejected.
+- ONNX export and parity verification were reported complete.
+- 129/129 automated regression tests passed.
+- Independent external scientific validation remains pending.
+
+**THIS IS THE FINAL PROJECT COMPLETION PHASE.**
+
+Do not start another training run.
+Do not create another model-development phase.
+Do not retrain, fine-tune or modify model weights.
+Do not change locked test results.
+Do not fabricate scientific results.
+Do not weaken existing tests.
+Do not redesign the approved frontend.
+
+Your goal is to make the existing application reliable, demonstrable, scientifically honest, visually polished and ready for an academic project demonstration.
+
+---
+
+# 1. COMPLETE PROJECT AUDIT
+
+Inspect the complete existing project before changing anything.
+
+Audit:
+- Frontend architecture.
+- Backend architecture.
+- API endpoints.
+- Database and persistence.
+- Image upload and storage.
+- Model registry.
+- Model inference pipelines.
+- OpenCV baseline.
+- PyTorch inference.
+- ONNX inference.
+- Image quality assessment.
+- Particle measurement.
+- Morphology classification.
+- Human-review workflow.
+- Analysis history.
+- CSV export.
+- PDF/HTML reporting.
+- Error handling.
+- Configuration and dependencies.
+
+Identify incomplete, broken, duplicated or misleading functionality.
+
+Do not replace functioning components unnecessarily.
+
+Create a backup or use version control before modifying important files.
+
+---
+
+# 2. FINAL MODEL GOVERNANCE
+
+Maintain the following model roles:
+
+**Candidate v3**
+- Current laboratory reference.
+- Retain existing checkpoint.
+- Do not describe as scientifically validated or production-proven.
+
+**YOLO11n-P2**
+- Experimental research candidate.
+- Keep its PyTorch and ONNX versions available.
+- Do not automatically promote it.
+
+**Model B**
+- Experimental high-recall reference.
+- Preserve its checkpoint and comparison functionality.
+
+**Production model**
+- Preserve the existing production designation unless the existing governance records explicitly authorize another model.
+
+Every inference result must identify which model actually produced it.
+
+The user must be able to distinguish:
+- Reference model.
+- Experimental model.
+- Baseline image-processing engine.
+- Research-only outputs.
+
+Do not silently substitute one model for another.
+
+---
+
+# 3. COMPLETE IMAGE-TO-REPORT WORKFLOW
+
+Verify the entire user workflow from beginning to end.
+
+The application must support:
+
+1. Open MICROCOUNT AI.
+2. Navigate to START ANALYSIS.
+3. Upload a microscopy image.
+4. Validate file type and image integrity.
+5. Display the uploaded image.
+6. Perform image quality assessment.
+7. Show warnings for low contrast, excessive crowding, poor focus or background interference where supported.
+8. Select an available inference engine.
+9. Run particle detection.
+10. Display bounding boxes or segmentation overlays where implemented.
+11. Display particle counts.
+12. Display morphology categories:
+   - Fibre
+   - Fragment
+   - Film
+   - Pellet
+13. Display confidence scores with an explanation that they are model scores, not necessarily calibrated probabilities.
+14. Display measurement results and units.
+15. Allow human correction or review where supported.
+16. Save analysis history.
+17. Export results to CSV.
+18. Generate a downloadable PDF or HTML report.
+19. Allow the user to revisit a previous analysis.
+
+Test the workflow with genuine microscopy images already available in the project.
+
+Do not invent new scientific measurements.
+
+If a workflow component is not implemented, implement it where feasible or clearly label it unavailable.
+
+---
+
+# 4. SCIENTIFIC MEASUREMENT INTEGRITY
+
+This is essential.
+
+Implement and verify the following safeguards:
+
+**Pixel measurements**
+- Display pixel-based dimensions when no calibration exists.
+- Identify the measurement method.
+- Do not label pixel values as micrometres.
+
+**Micrometre measurements**
+- Enable only when valid image calibration is available.
+- Record calibration scale and units.
+- Clearly show whether the measurement is calibrated.
+
+**Particle concentration**
+- Do not report particles per litre unless sample volume, filtration recovery and the relevant calculation inputs are available and documented.
+
+**Polymer identification**
+- Describe optical detections as suspected microplastic-like particles.
+- Never claim FTIR/Raman chemical confirmation unless an actual chemical-analysis result is supplied.
+
+**Morphology classification**
+- Show uncertainty where classification is unreliable.
+- Do not imply that every detected object is a confirmed microplastic.
+
+**Human review**
+- Keep manual verification available.
+- Flag ambiguous, overlapping, low-contrast and crowded detections for review.
+
+---
+
+# 5. IMAGE QUALITY AND RELIABILITY EXPERIENCE
+
+Create a clear image-quality assessment panel.
+
+Use only implemented and measured quality checks.
+
+Where supported, display:
+- Contrast assessment.
+- Focus or sharpness assessment.
+- Background interference.
+- Crowding.
+- Image resolution.
+- Detection uncertainty.
+- Human-review recommendation.
+
+Use understandable statuses such as:
+- Good image quality.
+- Acceptable image quality.
+- Review required.
+- Low contrast.
+- Dense field.
+- Background interference.
+
+Do not call these regulatory quality certifications.
+
+Explain why an image requires review.
+
+Do not block image analysis unnecessarily when a warning is sufficient.
+
+---
+
+# 6. FINAL AI LAB AND RESULTS DASHBOARD
+
+Make the AI Lab easy to understand and use.
+
+Display:
+- Selected inference engine.
+- Model name and version.
+- Research or reference status.
+- Image quality status.
+- Total candidate detections.
+- Fibre count.
+- Fragment count.
+- Film count.
+- Pellet count.
+- Confidence information.
+- Measurement units.
+- Calibration status.
+- Human-review status.
+- Processing time.
+
+Provide a clear visual distinction between:
+- Detected candidate particles.
+- Human-verified particles.
+- Uncertain detections.
+- Excluded false positives.
+
+Do not present an unreviewed AI detection count as a chemically confirmed microplastic count.
+
+Make the results panel readable and suitable for an academic demonstration.
+
+---
+
+# 7. REPORT GENERATION
+
+Verify CSV and PDF/HTML reports against actual analysis results.
+
+Each report should contain:
+
+- MICROCOUNT AI branding.
+- Analysis identifier.
+- Analysis date and time.
+- Original image filename.
+- Image dimensions.
+- Selected model and version.
+- Inference engine.
+- Confidence threshold.
+- Total candidate detections.
+- Morphology distribution.
+- Particle measurement results.
+- Measurement units.
+- Calibration information.
+- Image quality warnings.
+- Human-review status.
+- Scientific limitations.
+
+Include an annotated image where supported.
+
+Ensure exported results match the application's displayed values.
+
+Do not insert fabricated measurements or validation claims.
+
+---
+
+# 8. FINAL FRONTEND DESIGN POLISH
+
+Preserve the approved visual identity exactly.
+
+Brand:
+MICROCOUNT AI
+
+Tagline:
+SEE THE INVISIBLE. MEASURE THE IMPACT.
+
+Design system:
+- Midnight black: #080B0C
+- Acidic lime: #B7F000
+- Cobalt blue: #2457E6
+- Sora headings.
+- Manrope body text.
+- IBM Plex Mono technical labels.
+
+Preserve:
+- Dark editorial landing page.
+- Large translucent 3D sphere/droplet.
+- Floating blue and green particle objects.
+- Starfield particle background.
+- Three.js / React Three Fiber scene.
+- Subtle cursor interaction.
+- Existing hero layout.
+- START ANALYSIS navigation.
+- Hamburger menu.
+- Existing responsive layout.
+
+Do not replace the 3D visual with a static image.
+
+Do not simplify the approved design into generic dashboard cards.
+
+Polish:
+- Responsive behavior.
+- Navigation.
+- Loading states.
+- Empty states.
+- Error states.
+- Upload feedback.
+- Detection overlays.
+- Result readability.
+- Button consistency.
+- Accessibility.
+- Mobile layout.
+
+Keep the interface premium, scientific, minimal and professional.
+
+---
+
+# 9. ERROR HANDLING AND RELIABILITY
+
+Test:
+- Unsupported file uploads.
+- Corrupted images.
+- Oversized images.
+- Empty files.
+- Missing model weights.
+- Backend unavailable.
+- Inference failures.
+- ONNX loading errors.
+- Invalid API requests.
+- Database failures.
+- Report generation failures.
+- Interrupted analysis.
+- Repeated submissions.
+
+Show understandable error messages.
+
+Never display successful analysis when inference failed.
+
+Do not leave the UI indefinitely loading.
+
+Preserve analysis data when a recoverable error occurs.
+
+---
+
+# 10. FINAL REGRESSION TESTING
+
+Run the entire existing automated test suite.
+
+Add tests for any newly implemented workflow.
+
+Verify:
+- Frontend production build.
+- Backend health.
+- Image upload.
+- Model loading.
+- Inference.
+- OpenCV baseline.
+- PyTorch inference.
+- ONNX inference.
+- Model registry.
+- Particle counting.
+- Morphology display.
+- Measurement safeguards.
+- Image quality assessment.
+- Human-review functionality.
+- Analysis history.
+- CSV export.
+- PDF/HTML export.
+- API contracts.
+- Responsive frontend behavior.
+
+Report exact test totals and failures.
+
+Do not delete or weaken previous tests.
+
+---
+
+# 11. ACADEMIC DEMONSTRATION MODE
+
+Prepare a reliable demonstration workflow using existing genuine microscopy images.
+
+Create a clearly identified demonstration dataset using existing project assets.
+
+Demonstration sequence:
+
+1. Introduce MICROCOUNT AI.
+2. Explain the water sample filtration workflow.
+3. Upload a microscopy image.
+4. Show image quality assessment.
+5. Run AI-assisted particle detection.
+6. Show candidate particle overlays.
+7. Display morphology classification.
+8. Show pixel or calibrated measurements.
+9. Demonstrate manual review.
+10. Generate a scientific analysis report.
+11. Explain limitations and future scope.
+
+Do not create fake results for the demonstration.
+
+Do not imply that the sample has been chemically confirmed.
+
+---
+
+# 12. FINAL PROJECT DOCUMENTATION
+
+Create or update these documents:
+
+1. `MICROCOUNT_AI_FINAL_PROJECT_REPORT.md`
+2. `MICROCOUNT_AI_SYSTEM_ARCHITECTURE.md`
+3. `MICROCOUNT_AI_USER_GUIDE.md`
+4. `MICROCOUNT_AI_SCIENTIFIC_LIMITATIONS.md`
+5. `MICROCOUNT_AI_FINAL_TEST_REPORT.md`
+6. `MICROCOUNT_AI_DEMONSTRATION_GUIDE.md`
+7. `MICROCOUNT_AI_PROJECT_COMPLETION_CHECKLIST.md`
+
+The final project report must explain:
+
+- Project motivation.
+- Problem statement.
+- Objectives.
+- Existing microscopy workflow.
+- System architecture.
+- AI model development history.
+- Dataset composition and provenance.
+- Training methodology.
+- Final model comparison.
+- Detection and counting results.
+- Image-processing baseline.
+- Measurement methodology.
+- Software implementation.
+- Results and discussion.
+- Limitations.
+- Future scope.
+- Conclusion.
+
+Use only actual measured results from the existing project reports.
+
+Keep synthetic and real microscopy results separate.
+
+Do not invent references, experimental findings or scientific accuracy claims.
+
+---
+
+# 13. FINAL PROJECT COMPLETION AUDIT
+
+At the end, provide a clear checklist:
+
+A. Does the application launch successfully?
+
+B. Does image upload work?
+
+C. Does AI inference work?
+
+D. Are detection overlays displayed correctly?
+
+E. Are morphology counts displayed correctly?
+
+F. Are measurement safeguards working?
+
+G. Does manual review work?
+
+H. Does analysis history work?
+
+I. Do CSV and PDF/HTML reports work?
+
+J. Does the frontend preserve the approved design?
+
+K. Does the backend pass its health checks?
+
+L. Do all regression tests pass?
+
+M. Is the academic demonstration ready?
+
+N. Are the scientific limitations documented?
+
+O. Are all project documentation files complete?
+
+For each item, report:
+- PASS
+- FAIL
+- PARTIAL
+- NOT TESTED
+
+Provide actual evidence.
+
+Do not claim completion for an item that was not tested.
+
+---
+
+# FINAL INSTRUCTION
+
+This is the final project-completion phase.
+
+Do not start another model-training cycle.
+Do not change the locked evaluation results.
+Do not promote experimental models automatically.
+Do not redesign the approved frontend.
+Do not fabricate scientific claims.
+
+Prioritize a reliable working application, scientifically responsible outputs, polished user experience and a successful academic demonstration.
+
+At the end, provide a concise final completion report with:
+- What was completed.
+- What was fixed.
+- What was tested.
+- Exact test results.
+- Any remaining limitations.
+- Exact application launch commands.
+- Exact demonstration workflow.
+- Final project readiness status.
+
+The goal is to finish MICROCOUNT AI as a complete, functional and scientifically honest academic software project.
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-11-05T23:57:24+05:30.
+</ADDITIONAL_METADATA>
